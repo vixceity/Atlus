@@ -18,7 +18,7 @@ Live Website:
 | Select **Book room** and choose a session length of 30 minutes, 1 hour, or 2 hours. | After signing in, users can continue their reservation without having to reselect their booking details.|
 | Sign in and confirm a reservation. | Reservations are stored in the database, and room availability is updated accordingly. |
 | Attempt to reserve a second room before the existing reservation ends. | Booking restrictions prevent users from holding multiple active room reservations. |
-| Navigate to **My Bookings** and cancel your reservation. | Users can manage their reservations, and canceled rooms become available again. |
+| Navigate to **My Bookings** and cancel your reservation. | Users can manage their reservations, and canceled rooms become available immediately. |
 
 ## Design and accessibility
 
