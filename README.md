@@ -8,6 +8,13 @@ Live Website:
 
 **[Access Atlus](https://atluslibrary.vercel.app/)**
 
+Source Code:
+
+**[Download Source Code](https://github.com/vixceity/Atlus/releases/download/source-latest/atlus-source.zip)**
+
+--------------------
+
+
 ## Quick Tour of Atlus
 
 | Try it | What to look for |
